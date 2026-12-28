@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: keenable-legal-demo
+    runtime: python
+    plan: free
+    buildCommand: ""
+    startCommand: python3 server.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: KEENABLE_API_KEY
+        sync: false
